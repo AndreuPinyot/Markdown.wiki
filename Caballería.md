@@ -17,3 +17,4 @@ La caballería era diversa y variopinta, dependiendo en mayor parte del ejércit
 |Caballería acorazada|Armaduras de placas de acero|Espadas bastardas y alabardas|
 
 [Página de Caballería ligera](https://github.com/AndreuPinyot/Markdown/wiki/Caballer%C3%ADa-Ligera)
+[Página de Caballería Pesada](https://github.com/AndreuPinyot/Markdown/wiki/Caballer%C3%ADa-Pesada)
