@@ -12,6 +12,6 @@ La caballería era diversa y variopinta, dependiendo en mayor parte del ejércit
 
 |Tipo de caballería|Armadura|Arma|
 |------------------|--------|----|
-|Caballería ligera|Armaduras de cuero y refinados|Astas y espada corta|https://github.com/AndreuPinyot/Markdown/wiki/Caballer%C3%ADa-Acorazada|
+|Caballería ligera|Armaduras de cuero y refinados|Astas y espada corta|[Página de la Caballería ligera](https://github.com/AndreuPinyot/Markdown/wiki/Caballer%C3%ADa-Acorazada)|
 |Caballería pesada|Armaduras de hierro laminado|Espadas de mano y lanzas|
 |Caballería acorazada|Armaduras de placas de acero|Espadas bastardas y alabardas|
