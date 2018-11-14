@@ -25,3 +25,6 @@ La caballería era diversa y variopinta, dependiendo en mayor parte del ejércit
 ## Formaciones
 Yendo de aquí para allá por el campo de forma desorganizada no era una opción. Para lograr la máxima eficácia de impacto la caballería se movía en distintos tipos de formación:
 
+1. Formación en cuña
+2. Formación en diamante
+3. Formación en flecha
