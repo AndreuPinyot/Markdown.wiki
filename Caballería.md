@@ -12,3 +12,4 @@ La caballería era diversa y variopinta, dependiendo en mayor parte del ejércit
 
 |Tipo de caballería|Armadura|Arma|
 |------------------|--------|----|
+|:Caballería ligera:|:Armaduras de cuero y refinados:|:Astas y espada corta:|
