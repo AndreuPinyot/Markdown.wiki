@@ -1,4 +1,3 @@
 # Qué era?
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScooLRmA9jYStss-nM3d-QOY-vUyBVW-5m8G9T5Hgl0rA3gY27)
-
+![](https://c1.staticflickr.com/1/454/19956483471_4627cc10c1_b.jpg)
 La caballería pesada estaba conformada principalmente por guerreros entrenados y nobles de baja cuna. Aún así, su entrenamiento era profesional y eran grandes luchadores.
