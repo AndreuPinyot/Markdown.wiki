@@ -5,3 +5,10 @@
 ![](https://images-na.ssl-images-amazon.com/images/I/51xvzI2PCqL._SY450_.jpg)
 
 La caballería formaba una parte importante de los ejércitos de antaño, siendo el brazo ejecutor que terminaba con los enemigos batidos en retirada y la que destrozaba los flancos para llegar a la infantería que atacaba a distancia.
+
+## Tipos de caballería
+
+La caballería era diversa y variopinta, dependiendo en mayor parte del ejército al que pertenecía. Aún así, hay varios tipos de clasificación de esta:
+
+|Tipo de caballería|Armadura|Arma|
+|------------------|--------|----|
